@@ -30,6 +30,7 @@ const MINDBODY_SITE_ID = process.env.MINDBODY_SITE_ID;
 const MINDBODY_SITE_ID_EAST_MEADOW = process.env.MINDBODY_SITE_ID_EAST_MEADOW;
 const MINDBODY_SITE_ID_COMMACK = process.env.MINDBODY_SITE_ID_COMMACK || '5756457';
 const MINDBODY_SITE_ID_FRESH_MEADOWS = process.env.MINDBODY_SITE_ID_FRESH_MEADOWS || '5755023';
+const MINDBODY_SITE_ID_HUNTINGTON = process.env.MINDBODY_SITE_ID_HUNTINGTON || '5757553';
 
 if (!MINDBODY_API_KEY) {
   console.error("Missing MINDBODY_API_KEY in .env — refusing to run.");
@@ -53,6 +54,7 @@ const MINDBODY_SITES = [
   { id: MINDBODY_SITE_ID_EAST_MEADOW, name: 'East Meadow' },
   { id: MINDBODY_SITE_ID_COMMACK, name: 'Commack' },
   { id: MINDBODY_SITE_ID_FRESH_MEADOWS, name: 'Fresh Meadows' },
+  { id: MINDBODY_SITE_ID_HUNTINGTON, name: 'Huntington' },
 ];
 
 // Mindbody staff credentials, used only by the getOrCreateGHLContact

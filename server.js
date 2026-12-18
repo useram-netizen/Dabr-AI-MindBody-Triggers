@@ -69,6 +69,7 @@ const SITE_LOCATION_NAMES = {
   5756786: { 1: 'East Meadow', 2: 'East Meadow' },
   5755023: { 1: 'Fresh Meadows' },
   5756457: { 1: 'Commack' },
+  5757553: { 1: 'Huntington' },
 };
 
 const LOCATION_ID_TO_NAME = {
@@ -1330,6 +1331,7 @@ async function handleFirstClassCompleted(eventData) {
     const locationName = (siteLocations && siteLocations[eventData.locationId])
       || (eventData.siteId === 5756457 || eventData.siteId === '5756457' ? 'Commack' : null)
       || (eventData.siteId === 5755023 || eventData.siteId === '5755023' ? 'Fresh Meadows' : null)
+      || (eventData.siteId === 5757553 || eventData.siteId === '5757553' ? 'Huntington' : null)
       || LOCATION_ID_TO_NAME[eventData.locationId]
       || toSafeString(eventData.locationId);
 

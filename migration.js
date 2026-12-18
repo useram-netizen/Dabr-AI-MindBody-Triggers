@@ -57,7 +57,7 @@ const GHL_HEADERS = {
 };
 
 // The Mindbody sites this studio operates across.
-const MIGRATION_SITES = [5744518, 5755023, 5756457];
+const MIGRATION_SITES = [5744518, 5755023, 5756457, 5757553];
 
 // Location IDs overlap across sites (both have a location with Id: 1), so
 // the tag mapping is keyed by site AND home-location together.
@@ -65,6 +65,7 @@ const SITE_LOCATION_TAGS = {
   5744518: { 1: "mb-location-albertson", 2: "mb-location-east-meadow" },
   5755023: { 1: "mb-location-fresh-meadows" },
   5756457: { 1: "mb-location-commack" },
+  5757553: { 1: "mb-location-huntington" },
 };
 
 // Fallback tag if client's HomeLocation is null or not explicitly set.
@@ -72,6 +73,7 @@ const SITE_DEFAULT_TAGS = {
   5744518: "mb-location-albertson",
   5755023: "mb-location-fresh-meadows",
   5756457: "mb-location-commack",
+  5757553: "mb-location-huntington",
 };
 
 // Log file for each site's migration runs so a full permanent audit trail is kept.
@@ -79,6 +81,7 @@ const SITE_LOG_FILES = {
   5744518: "migration-log.txt",
   5755023: "migration-fresh-meadows-log.txt",
   5756457: "migration-commack-log.txt",
+  5757553: "migration-huntington-log.txt",
 };
 
 function logMigration(siteId, message) {
